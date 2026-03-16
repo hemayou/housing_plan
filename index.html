@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北京市"十五五"住房发展规划技术路线图</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap');
+
+:root {
+  --red: #C0392B;
+  --red-light: #E74C3C;
+  --red-bg: rgba(192,57,43,0.08);
+  --blue: #1A5EA8;
+  --blue-light: #2E86DE;
+  --blue-bg: rgba(26,94,168,0.08);
+  --gold: #D4A017;
+  --gold-light: #F1C40F;
+  --gold-bg: rgba(212,160,23,0.1);
+  --bg: #F5F6FA;
+  --surface: #FFFFFF;
+  --text: #1a1a2e;
+  --text-muted: #5a5a7a;
+  --border: #e0e2ea;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.1);
+  --transition: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  padding: 40px 20px 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at 30% 50%, rgba(192,57,43,0.15) 0%, transparent 50%),
+              radial-gradient(ellipse at 70% 50%, rgba(26,94,168,0.15) 0%, transparent 50%);
+  animation: headerGlow 8s ease-in-out infinite alternate;
+}
+@keyframes headerGlow {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-2%, 2%); }
+}
+.header-content {
+  position: relative;
+  z-index: 1;
+}
+.header h1 {
+  font-size: clamp(22px, 3.5vw, 36px);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+.header .subtitle {
+  font-size: clamp(13px, 1.8vw, 16px);
+  opacity: 0.7;
+  font-weight: 300;
+}
+
+/* Flow connector */
+.flow-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+/* Layer section */
+.layer-section {
+  margin-bottom: 12px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+.layer-section:nth-child(1) { animation-delay: 0.1s; }
+.layer-section:nth-child(2) { animation-delay: 0.2s; }
+.layer-section:nth-child(3) { animation-delay: 0.3s; }
+.layer-section:nth-child(4) { animation-delay: 0.4s; }
+.layer-section:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Layer header */
+.layer-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 10px 10px 0 0;
+  cursor: default;
+  position: relative;
+}
+.layer-header.blue {
+  background: linear-gradient(135deg, var(--blue) 0%, #2471B9 100%);
+  color: white;
+}
+.layer-header.red {
+  background: linear-gradient(135deg, var(--red) 0%, #D94335 100%);
+  color: white;
+}
+.layer-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.layer-title {
+  font-size: clamp(16px, 2.2vw, 22px);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Items grid */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  padding: 12px;
+  background: var(--surface);
+  border-radius: 0 0 10px 10px;
+  border: 1px solid var(--border);
+  border-top: none;
+}
+
+/* Item card */
+.item-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all var(--transition);
+  cursor: pointer;
+  position: relative;
+}
+.item-card:hover {
+  border-color: var(--blue-light);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+.item-card.expanded {
+  border-color: var(--blue);
+  box-shadow: var(--shadow-lg);
+}
+.item-card.red-accent:hover {
+  border-color: var(--red-light);
+}
+.item-card.red-accent.expanded {
+  border-color: var(--red);
+}
+
+.card-header {
+  padding: 12px 14px 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.card-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+.card-icon.blue { background: var(--blue-bg); color: var(--blue); }
+.card-icon.red { background: var(--red-bg); color: var(--red); }
+.card-icon.gold { background: var(--gold-bg); color: var(--gold); }
+
+.card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  flex: 1;
+}
+.expand-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition);
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.item-card.expanded .expand-icon {
+  transform: rotate(180deg);
+}
+
+/* Keywords */
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 0 14px 10px;
+}
+.keyword {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.keyword.blue { background: var(--blue-bg); color: var(--blue); }
+.keyword.red { background: var(--red-bg); color: var(--red); }
+.keyword.gold { background: var(--gold-bg); color: #8B6914; }
+
+/* Expandable content */
+.card-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.item-card.expanded .card-details {
+  max-height: 600px;
+}
+.details-content {
+  padding: 0 14px 14px;
+  border-top: 1px solid var(--border);
+  margin-top: 0;
+  padding-top: 10px;
+}
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateX(-8px);
+  animation: none;
+}
+.item-card.expanded .detail-item {
+  animation: slideIn 0.3s ease forwards;
+}
+.item-card.expanded .detail-item:nth-child(1) { animation-delay: 0.05s; }
+.item-card.expanded .detail-item:nth-child(2) { animation-delay: 0.1s; }
+.item-card.expanded .detail-item:nth-child(3) { animation-delay: 0.15s; }
+.item-card.expanded .detail-item:nth-child(4) { animation-delay: 0.2s; }
+.item-card.expanded .detail-item:nth-child(5) { animation-delay: 0.25s; }
+.item-card.expanded .detail-item:nth-child(6) { animation-delay: 0.3s; }
+.item-card.expanded .detail-item:nth-child(7) { animation-delay: 0.35s; }
+
+@keyframes slideIn {
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.detail-bullet {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+.detail-bullet.blue { background: var(--blue); }
+.detail-bullet.red { background: var(--red); }
+.detail-bullet.gold { background: var(--gold); }
+
+/* Flow arrow between layers */
+.flow-arrow {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0;
+}
+.flow-arrow svg {
+  opacity: 0.3;
+}
+
+/* Output section at bottom */
+.output-section {
+  margin-top: 16px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(212,160,23,0.08) 0%, rgba(241,196,15,0.05) 100%);
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  text-align: center;
+  opacity: 0;
+  animation: fadeInUp 0.6s ease forwards;
+  animation-delay: 0.7s;
+}
+.output-title {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700;
+  color: #8B6914;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.output-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.output-chip {
+  padding: 8px 16px;
+  background: white;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #8B6914;
+  transition: all var(--transition);
+  cursor: default;
+}
+.output-chip:hover {
+  background: var(--gold);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Expand all button */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 0 8px;
+}
+.ctrl-btn {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: white;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition);
+  font-family: inherit;
+}
+.ctrl-btn:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--blue-bg);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.footer a:hover {
+  color: var(--blue);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .items-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 8px;
+  }
+  .layer-header {
+    padding: 12px 14px;
+  }
+  .flow-container {
+    padding: 12px 10px 30px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .items-grid.cols-7 {
+    grid-template-columns: repeat(7, 1fr);
+  }
+  .items-grid.cols-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .items-grid.cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (min-width: 900px) and (max-width: 1199px) {
+  .items-grid.cols-7 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .items-grid.cols-5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #c0c0c8; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #a0a0a8; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-content">
+    <h1>北京市"十五五"住房发展规划</h1>
+    <div class="subtitle">技术路线图 · 北京市城市规划设计研究院</div>
+  </div>
+</div>
+
+<div class="flow-container">
+  <div class="controls">
+    <button class="ctrl-btn" onclick="expandAll()">展开全部</button>
+    <button class="ctrl-btn" onclick="collapseAll()">收起全部</button>
+  </div>
+
+  <!-- Layer 1: 关联要素分析 -->
+  <div class="layer-section">
+    <div class="layer-header blue">
+      <div class="layer-number">1</div>
+      <div class="layer-title">关联要素分析</div>
+    </div>
+    <div class="items-grid cols-7">
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">人</div>
+          <div class="card-title">人口</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">总量平台期</span>
+          <span class="keyword blue">深度老龄化</span>
+          <span class="keyword blue">职住失衡</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>常住人口2184万，总量进入平台期</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>60岁以上人口占比22%，深度老龄化加速</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>京籍vs非京籍住房需求鸿沟持续扩大</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>青年人才Q1净流出约30万人</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>家庭小型化趋势：户均人口降至2.3人</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">产</div>
+          <div class="card-title">产业</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">多极协同</span>
+          <span class="keyword blue">创新西北象限</span>
+          <span class="keyword blue">AI+科技</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>产业空间呈多极化：中关村、CBD、金融街、望京</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>创新产业集中在西北象限（海淀-昌平）</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>AI+大厂、金融业、科研为青年就业核心</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>产业升级能否破局是住房市场关键变量</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">就</div>
+          <div class="card-title">就业</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">规模下降79万</span>
+          <span class="keyword blue">混合化</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>就业人口较峰值下降约79万</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>就业形态混合化、社区化趋势明显</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>城服人员120-150万人居住需求亟待解决</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>青年就业聚集：中关村/CBD/学院路/望京</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">交</div>
+          <div class="card-title">交通</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">TOD导向</span>
+          <span class="keyword blue">网络化</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>轨道交通进入网络化时代，多节点结构</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>13号线/1号线支线/22号线重塑居住格局</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>45分钟通勤占比57%，60分钟以上29%</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>都市圈跨市通勤：三河-朝阳4.5万人</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">资</div>
+          <div class="card-title">资金</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">土地出让分化</span>
+          <span class="keyword blue">REITs</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>土地出让收入约1920亿元</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>房地产开发投资增长-12.1%（2024）</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>探索保租房REITs扩容</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>城市更新投资部分替代传统开发</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">地</div>
+          <div class="card-title">土地</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">总量收缩</span>
+          <span class="keyword blue">存量为主</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>新增建设用地总量持续收缩</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>中心城区居住用地供应仅34%，需提升至50%</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>控制商办用地，增加住宅供给</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>新增资源：东坝金盏/管庄/丰台站等</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">房</div>
+          <div class="card-title">住房</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">紧平衡</span>
+          <span class="keyword blue">市场调整</span>
+          <span class="keyword blue">需求转折</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>保有量850-890万套，套户比约1:1</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>40%住房为2000年前建设，品质老化</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>房价收入比从33.3降至18.8</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>租金收入比从29.5%降至25.4%</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>京籍/非京籍两个平行市场</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flow-arrow"><svg width="24" height="20" viewBox="0 0 24 20"><path d="M12 0v16M6 10l6 6 6-6" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+  <!-- Layer 2: 发展形势研判 -->
+  <div class="layer-section">
+    <div class="layer-header red">
+      <div class="layer-number">2</div>
+      <div class="layer-title">发展形势研判</div>
+    </div>
+    <div class="items-grid cols-5">
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">史</div>
+          <div class="card-title">历史方位</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">三阶段演进</span>
+          <span class="keyword red">三重周期叠加</span>
+          <span class="keyword red">筑底关键期</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>1998-2025三阶段：福利分房→市场化扩张→存量转型</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>三重周期叠加：长周期+中周期+短周期</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>当前处于筑底关键期</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>26-27年价格可能继续下行10-20%后稳定</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">际</div>
+          <div class="card-title">国际对标</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">近似日本90年代</span>
+          <span class="keyword red">轻量版东京</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>与日本90年代近似：增量转存量，人口结构性风险</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>三情景：熊40% / 平45% / 牛15%</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>北京特殊性：土地财政约束，人口双控</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>关键：从"成长股"转型为"红利资产"</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">转</div>
+          <div class="card-title">五个关键转型</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">存量优化</span>
+          <span class="keyword red">租购并举</span>
+          <span class="keyword red">投资于人</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>①增量扩张→存量优化+精准增量</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>②以购为主→租购并举、以租为先</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>③人口总量→就业岗位+人才结构</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>④政府主导→市场机制+政府调节</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>⑤单一住房→要素协同居住生活规划</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">战</div>
+          <div class="card-title">五个关键挑战</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">需求变化</span>
+          <span class="keyword red">信心修复</span>
+          <span class="keyword red">空间错配</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>人口结构转型，需求基本面根本性变化</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>市场信心修复面临持久压力</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>供需空间错配，职住分离</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>存量品质老化，好房子供给不足</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>青年人才支持不足，留人面临竞争</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">略</div>
+          <div class="card-title">六大战略布局</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">止跌回稳</span>
+          <span class="keyword red">品质革命</span>
+          <span class="keyword red">模式重构</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>①止跌回稳：12-18个月窗口期</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>②存量提质：品质革命</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>③投资于人：3万套青年公寓</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>④空间统筹：中心城区倾斜</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>⑤租购并举：公租房+保租房</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>⑥模式重构：持有运营转型</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flow-arrow"><svg width="24" height="20" viewBox="0 0 24 20"><path d="M12 0v16M6 10l6 6 6-6" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+  <!-- Layer 3: 需求测算与供需匹配 -->
+  <div class="layer-section">
+    <div class="layer-header blue">
+      <div class="layer-number">3</div>
+      <div class="layer-title">需求测算与供需匹配</div>
+    </div>
+    <div class="items-grid cols-5">
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">公</div>
+          <div class="card-title">公租房需求</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">约3万套</span>
+          <span class="keyword blue">覆盖率2.5%</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>方法一（覆盖率2.5%）：新增2.7万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>方法二（保障率90%）：新增约3.7万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>最终结论：取均值约3万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>优化认定标准，完善分配退出机制</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">保</div>
+          <div class="card-title">保租房与长租</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">10-15万套</span>
+          <span class="keyword blue">占保有量6%</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>供给侧（占保有量6%）：新增15万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>青年公寓3万套+城服宿舍3-5万间</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>综合：新增10-15万套（间）</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>多渠道：存量商办/N+1改造</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">安</div>
+          <div class="card-title">安置房需求</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">约6-8万套</span>
+          <span class="keyword blue">多元安置</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>城中村5-6万户+棚户区4万+平房2万</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>已在库6.2万套，缺口6-8万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>多元安置：货币化/房票/外购房源</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>严控增量，盘活存量</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">商</div>
+          <div class="card-title">商品房需求</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">15-20万套</span>
+          <span class="keyword blue">改善型主导</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>改善群体15.5万套（主力）</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>新市民刚需约2.5万套</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>三居室及以上占比76%-82%</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>小体量·低总价·高品质</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon gold">∑</div>
+          <div class="card-title">总量预测</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">40-50万套（间）</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>公租房约3万套</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>保租房+长租10-15万套</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>安置房6-8万套</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>商品房15-20万套</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>较十四五（100万套）大幅缩减</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flow-arrow"><svg width="24" height="20" viewBox="0 0 24 20"><path d="M12 0v16M6 10l6 6 6-6" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+  <!-- Layer 4: 规划目标与指标 -->
+  <div class="layer-section">
+    <div class="layer-header red">
+      <div class="layer-number">4</div>
+      <div class="layer-title">规划目标与指标体系</div>
+    </div>
+    <div class="items-grid cols-7">
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">标</div>
+          <div class="card-title">总体目标</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">安全稳健</span>
+          <span class="keyword red">新模式</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>到2030年构建安全稳健、协同高效的住房体系</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>增量扩张→存量优化转型</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>规模供给→质量治理转型</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>房地产发展新模式基本建立</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">居</div>
+          <div class="card-title">居住水平</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">40-50万套</span>
+          <span class="keyword red">宜居33%</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>新增住房40-50万套（间）</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>宜居家庭（25-40㎡/人）占比→33%-34%</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>当前25㎡以下家庭仍占28.6%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">体</div>
+          <div class="card-title">体系结构</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">公租2.5%</span>
+          <span class="keyword red">保租6%</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>公租房覆盖率2.5%【约束型】</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>备案保障率90%【约束型】</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>保租房占保有量6%【引导型】</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>商品房15-20万套【引导型】</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">质</div>
+          <div class="card-title">居住品质</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">应改愿改尽改</span>
+          <span class="keyword red">D级消除</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>老旧小区应改愿改尽改</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>D级危旧住房隐患全面消除</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>物业服务覆盖率持续提升</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>万人诉求率持续降低</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">空</div>
+          <div class="card-title">空间布局</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">中心城50%</span>
+          <span class="keyword red">轨道区60%</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>中心城区居住用地→50%</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>保租房轨道/就业区占比→60%</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>45分钟通勤占比持续监测</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon red">经</div>
+          <div class="card-title">经济支撑</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword red">GDP 10%</span>
+          <span class="keyword red">出让稳定</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet red"></div><span>土地出让收入保持稳定</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>房地产业GDP占比约10%</span></div>
+            <div class="detail-item"><div class="detail-bullet red"></div><span>城市更新投资比重持续监测</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card red-accent" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon gold">表</div>
+          <div class="card-title">指标总表</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">25个指标</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>约束型2个：覆盖率/保障率</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>引导型12个：总量/占比/品质等</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>监测型11个：房价/GDP/投资等</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="flow-arrow"><svg width="24" height="20" viewBox="0 0 24 20"><path d="M12 0v16M6 10l6 6 6-6" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+  <!-- Layer 5: 关键策略 -->
+  <div class="layer-section">
+    <div class="layer-header blue">
+      <div class="layer-number">5</div>
+      <div class="layer-title">关键策略与行动</div>
+    </div>
+    <div class="items-grid cols-5">
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">供</div>
+          <div class="card-title">健全供应体系</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">市场+保障</span>
+          <span class="keyword blue">全生命周期</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>家庭生命周期适配的住房体系</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>公租房：优化认定/分配/退出机制</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>保租房：N+1改造/青年公寓试点</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>商品房：小体量·低总价·高品质</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>收旧改保：以旧换新畅通链条</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">空</div>
+          <div class="card-title">优化空间布局</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">圈层分工</span>
+          <span class="keyword blue">轨道引领</span>
+          <span class="keyword blue">都市圈</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>圈层分工：核心区/中心城/副中心/多点/涵养区</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>产居联动：就业空间+通勤圈统筹</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>轨道引领：在建线路沿线机遇区</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>都市圈协同：共建人才社区</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>三级传导：总规→专项→控规</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">更</div>
+          <div class="card-title">存量更新路径</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">平房更新</span>
+          <span class="keyword blue">危楼改建</span>
+          <span class="keyword blue">城中村</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>平房区：退租4000户/年，整院落腾退</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>危楼：C/D级优先改造，租售结合</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>老旧小区：8项综合改造内容</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>城中村：一村一策，不搞大拆大建</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>新供应：优化功能结构，控商办增住宅</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon blue">质</div>
+          <div class="card-title">品质风貌提升</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword blue">四好建设</span>
+          <span class="keyword blue">九好体系</span>
+          <span class="keyword blue">开放街区</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>重塑"四好"价值：好≠贵/隔离/一刀切</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>价值金字塔：可负担→适应→流动→复合→美学</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>九好建设：规划/环境/设计/材料/建造/质量/装修/运维/服务</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>规划创新：容积率-高度-密度弹性联动</span></div>
+            <div class="detail-item"><div class="detail-bullet blue"></div><span>开放街区：按需开放、分时共享</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-card" onclick="toggleCard(this)">
+        <div class="card-header">
+          <div class="card-icon gold">制</div>
+          <div class="card-title">治理与机制</div>
+          <div class="expand-icon"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="keywords">
+          <span class="keyword gold">待完善</span>
+        </div>
+        <div class="card-details">
+          <div class="details-content">
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>社区治理：党建引领+物业全覆盖</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>要素联动：人房地钱协同机制</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>数字智慧平台建设</span></div>
+            <div class="detail-item"><div class="detail-bullet gold"></div><span>（该部分后续待完善）</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Output -->
+  <div class="output-section">
+    <div class="output-title">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.47 5.01L18 7.76l-4 3.9.94 5.51L10 14.26l-4.94 2.91.94-5.51-4-3.9 5.53-.75z" fill="#D4A017"/></svg>
+      规划成果输出
+    </div>
+    <div class="output-items">
+      <div class="output-chip">住房发展规划文本</div>
+      <div class="output-chip">规划指标体系（25个）</div>
+      <div class="output-chip">住房供需测算报告</div>
+      <div class="output-chip">空间布局方案</div>
+      <div class="output-chip">重大项目清单（11类）</div>
+      <div class="output-chip">政策工具箱</div>
+      <div class="output-chip">"好房子"标准体系</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+</div>
+
+<script>
+function toggleCard(card) {
+  card.classList.toggle('expanded');
+}
+
+function expandAll() {
+  document.querySelectorAll('.item-card').forEach(c => c.classList.add('expanded'));
+}
+
+function collapseAll() {
+  document.querySelectorAll('.item-card').forEach(c => c.classList.remove('expanded'));
+}
+
+// Scroll-triggered animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.animationPlayState = 'running';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.layer-section, .output-section').forEach(el => {
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
